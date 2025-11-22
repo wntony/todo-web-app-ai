@@ -1,0 +1,75 @@
+{
+  "name": "TodoFocus - Todo App with Pomodoro Timer",
+  "short_name": "TodoFocus",
+  "description": "A clean, minimal Todo app with integrated Pomodoro timer for enhanced productivity",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ff6a00",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "lang": "en",
+  "categories": ["productivity", "utilities"],
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "/favicon.ico",
+      "sizes": "192x192",
+      "type": "image/x-icon",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/favicon.ico",
+      "sizes": "512x512",
+      "type": "image/x-icon",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Add Todo",
+      "short_name": "Add",
+      "description": "Quickly add a new todo",
+      "url": "/?action=add",
+      "icons": [
+        {
+          "src": "/favicon.ico",
+          "sizes": "96x96"
+        }
+      ]
+    },
+    {
+      "name": "Start Pomodoro",
+      "short_name": "Focus",
+      "description": "Start a Pomodoro focus session",
+      "url": "/?view=pomodoro",
+      "icons": [
+        {
+          "src": "/favicon.ico",
+          "sizes": "96x96"
+        }
+      ]
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "1280x720",
+      "type": "image/x-icon",
+      "form_factor": "wide",
+      "label": "TodoFocus main interface"
+    },
+    {
+      "src": "/favicon.ico",
+      "sizes": "750x1334",
+      "type": "image/x-icon",
+      "form_factor": "narrow",
+      "label": "TodoFocus mobile view"
+    }
+  ]
+}
+

@@ -1,0 +1,190 @@
+:root {
+  /* Primary Colors */
+  --color-primary: #ff6a00;
+  --color-primary-light: #ff8533;
+  --color-primary-dark: #cc5500;
+  --color-on-primary: #ffffff;
+  
+  /* Background Colors */
+  --color-bg: #ffffff;
+  --color-bg-secondary: #f8f9fa;
+  --color-bg-tertiary: #f1f3f4;
+  --color-surface: #ffffff;
+  --color-surface-variant: #f5f5f5;
+  
+  /* Text Colors */
+  --color-text: #333333;
+  --color-text-secondary: #666666;
+  --color-text-muted: #999999;
+  --color-text-on-primary: #ffffff;
+  
+  /* Border Colors */
+  --color-border: #e0e0e0;
+  --color-border-light: #f0f0f0;
+  --color-border-focus: var(--color-primary);
+  
+  /* Status Colors */
+  --color-success: #28a745;
+  --color-success-light: #d4edda;
+  --color-warning: #ffc107;
+  --color-warning-light: #fff3cd;
+  --color-error: #dc3545;
+  --color-error-light: #f8d7da;
+  --color-info: #17a2b8;
+  --color-info-light: #d1ecf1;
+  
+  /* Calendar Colors */
+  --color-calendar-today: var(--color-primary);
+  --color-calendar-selected: var(--color-primary-light);
+  --color-calendar-other-month: var(--color-text-muted);
+  --color-calendar-weekend: var(--color-text-secondary);
+  
+  /* Todo Status Colors */
+  --color-todo-completed: var(--color-success);
+  --color-todo-overdue: var(--color-error);
+  --color-todo-due-today: var(--color-warning);
+  --color-todo-due-soon: var(--color-info);
+  
+  /* Pomodoro Colors */
+  --color-pomodoro-work: var(--color-primary);
+  --color-pomodoro-break: var(--color-success);
+  --color-pomodoro-long-break: var(--color-info);
+  
+  /* Spacing */
+  --spacing-xs: 0.25rem;
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 1.5rem;
+  --spacing-xl: 2rem;
+  --spacing-2xl: 3rem;
+  
+  /* Border Radius */
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+  --radius-full: 9999px;
+  
+  /* Shadows */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  
+  /* Typography */
+  --font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+  --font-family-mono: 'SF Mono', Monaco, Inconsolata, 'Roboto Mono', Consolas, 'Courier New', monospace;
+  
+  /* Font Sizes */
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-base: 1rem;
+  --font-size-lg: 1.125rem;
+  --font-size-xl: 1.25rem;
+  --font-size-2xl: 1.5rem;
+  --font-size-3xl: 1.875rem;
+  --font-size-4xl: 2.25rem;
+  
+  /* Font Weights */
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  
+  /* Line Heights */
+  --line-height-tight: 1.25;
+  --line-height-normal: 1.5;
+  --line-height-relaxed: 1.75;
+  
+  /* Transitions */
+  --transition-fast: 150ms ease-in-out;
+  --transition-normal: 250ms ease-in-out;
+  --transition-slow: 350ms ease-in-out;
+  
+  /* Z-Index */
+  --z-dropdown: 1000;
+  --z-sticky: 1020;
+  --z-fixed: 1030;
+  --z-modal-backdrop: 1040;
+  --z-modal: 1050;
+  --z-popover: 1060;
+  --z-tooltip: 1070;
+  
+  /* Breakpoints (for reference in media queries) */
+  --breakpoint-sm: 640px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1024px;
+  --breakpoint-xl: 1280px;
+  
+  /* Component Specific */
+  --header-height: 4rem;
+  --sidebar-width: 16rem;
+  --sidebar-width-collapsed: 4rem;
+  
+  /* Form Elements */
+  --input-height: 2.5rem;
+  --input-padding-x: 0.75rem;
+  --input-padding-y: 0.5rem;
+  --button-height: 2.5rem;
+  --button-padding-x: 1rem;
+  --button-padding-y: 0.5rem;
+  
+  /* Calendar Specific */
+  --calendar-cell-size: 2.5rem;
+  --calendar-cell-size-mobile: 2rem;
+  
+  /* Pomodoro Timer */
+  --timer-size: 12rem;
+  --timer-size-mobile: 10rem;
+  --timer-stroke-width: 8;
+  
+  /* Animation Durations */
+  --animation-duration-fast: 200ms;
+  --animation-duration-normal: 300ms;
+  --animation-duration-slow: 500ms;
+}
+
+/* Dark mode variables (for future use) */
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* Note: Dark mode is not required per specifications, 
+       but these variables are here for potential future use */
+    --color-bg-dark: #1a1a1a;
+    --color-surface-dark: #2d2d2d;
+    --color-text-dark: #ffffff;
+    --color-text-secondary-dark: #cccccc;
+    --color-border-dark: #404040;
+  }
+}
+
+/* Compact mode variables */
+.compact-mode {
+  --spacing-xs: 0.125rem;
+  --spacing-sm: 0.25rem;
+  --spacing-md: 0.5rem;
+  --spacing-lg: 0.75rem;
+  --spacing-xl: 1rem;
+  --spacing-2xl: 1.5rem;
+  
+  --input-height: 2rem;
+  --button-height: 2rem;
+  --calendar-cell-size: 2rem;
+  --calendar-cell-size-mobile: 1.75rem;
+  
+  --font-size-base: 0.875rem;
+  --font-size-sm: 0.75rem;
+  --font-size-lg: 1rem;
+}
+
+/* Large font mode */
+.large-font {
+  --font-size-xs: 0.875rem;
+  --font-size-sm: 1rem;
+  --font-size-base: 1.125rem;
+  --font-size-lg: 1.25rem;
+  --font-size-xl: 1.5rem;
+  --font-size-2xl: 1.75rem;
+  --font-size-3xl: 2.25rem;
+  --font-size-4xl: 2.75rem;
+}
+
